@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ultimiz</title>
+    <style>
+        body{
+            background-color: white;
+        }
+        .container{
+            width:300px;
+            height:600px;
+            background-color: beige;
+        }
+        .box{
+            width: 100px;
+            height:100px;
+        }
+        .red{
+            background-color:red;
+            position: relative;
+            top:100px;
+            left:100px;
+        }
+        .green{
+            background-color:green;
+            position:absolute;
+            bottom:0;
+            right:0;
+
+        }
+        .blue{
+            background-color: blue;
+            position:fixed;
+            top:250px;
+            left:20px;
+        }
+        .purpel{
+            background-color: purple; 
+            position:sticky;
+            top:500px;
+
+        }
+    </style>
+</head>    
+<body>
+    <div class="container">
+        <div class="box red">relative</div>
+        <div class="box green">absolute</div>
+        <div class="box blue">fixed</div>
+        <div class="box purpel">sticky</div>
+    </div>
+</body>
